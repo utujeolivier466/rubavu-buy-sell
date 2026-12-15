@@ -16,9 +16,11 @@ export function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12 mb-8 sm:mb-12">
           {/* Company Info */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <div className="text-lg sm:text-xl font-bold text-white mb-2 sm:mb-3">
-              Rubavu Buy and Sell Ltd
-            </div>
+            <img
+              src="/rbs-horizontal-photoroom.png"
+              alt="Rubavu Buy and Sell Ltd - Your Trusted Real Estate Partner"
+              className="h-14 w-auto max-w-[260px] mb-4 object-contain"
+            />
             <p className="text-xs sm:text-sm text-gray-400 mb-3 sm:mb-4">
               Your Trusted Real Estate Partner. Helping clients buy, sell, and invest in quality properties across Rubavu and beyond.
             </p>

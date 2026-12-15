@@ -70,7 +70,7 @@ function AboutPage() {
           '@type': 'RealEstateAgent',
           name: 'Rubavu Buy and Sell Ltd',
           url: 'https://www.rubavubuyandsell.com/',
-          logo: 'https://www.rubavubuyandsell.com/favicon.png',
+          logo: 'https://www.rubavubuyandsell.com/rbs-horizontal.png',
           image: 'https://www.rubavubuyandsell.com/heroimage.jpeg',
           description: 'Real estate company in Rubavu District, Rwanda. Buy, sell, and invest in houses, land, apartments, and commercial properties around Lake Kivu and Gisenyi.',
           telephone: '+250782424382',
