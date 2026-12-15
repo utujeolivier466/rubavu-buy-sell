@@ -86,7 +86,7 @@ function BlogPostPage() {
           name: 'Rubavu Buy and Sell Ltd',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://www.rubavubuyandsell.com/favicon.png',
+            url: 'https://www.rubavubuyandsell.com/rbs-horizontal.png',
           },
         },
         mainEntityOfPage: `https://www.rubavubuyandsell.com/blog/${post.slug}`,

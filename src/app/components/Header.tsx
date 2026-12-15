@@ -34,13 +34,14 @@ export function Header() {
           {/* Logo */}
           <button
             onClick={() => navigate('/')}
-            className="flex items-center gap-3 flex-shrink-0 hover:opacity-80 transition-opacity"
+            className="flex items-center flex-shrink-0 hover:opacity-80 transition-opacity"
+            aria-label="Go to Rubavu Buy and Sell home page"
           >
-            <img src="/favicon.png" alt="Rubavu logo" className="h-16 w-auto rounded-md object-contain" />
-            <div className="hidden md:block text-left">
-              <div className="text-sm sm:text-base font-semibold text-gray-900">Rubavu Buy and Sell Ltd</div>
-              <div className="text-xs sm:text-sm text-gray-600">Your Trusted Real Estate Partner</div>
-            </div>
+            <img
+              src="/rbs-horizontal.svg"
+              alt="Rubavu Buy and Sell Ltd - Your Trusted Real Estate Partner"
+              className="h-10 sm:h-12 lg:h-14 w-auto max-w-[58vw] sm:max-w-none object-contain"
+            />
           </button>
 
           {/* Desktop Navigation */}
