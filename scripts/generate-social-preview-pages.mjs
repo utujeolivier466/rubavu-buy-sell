@@ -94,9 +94,9 @@ function buildPage({ title, description, image, url, type = 'website' }, assetTa
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=20261215" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/favicon.png?v=20261215" sizes="512x512" />
+    <link rel="apple-touch-icon" href="/favicon.png?v=20261215" />
     ${head}
     ${assetTags}
   </head>
